@@ -19,9 +19,6 @@ gem "tzinfo-data", platforms: %i[ windows jruby ]
 # Reduces boot times through caching; required in config/boot.rb
 gem "bootsnap", require: false
 
-# Exception handling
-gem "rollbar"
-
 # Propshaft for modern asset handling
 gem "propshaft"
 
